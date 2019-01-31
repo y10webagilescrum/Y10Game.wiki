@@ -1,0 +1,1 @@
+For a startup screen I want a picture of the game in action with instructions on how to play to game, like wasd for player one and uparrow,downarrow, leftarrow, and rightarrow for player two . Also a button to press like "enter" to start the game.    
