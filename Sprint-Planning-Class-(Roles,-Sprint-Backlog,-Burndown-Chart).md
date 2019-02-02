@@ -10,6 +10,11 @@ Logan, Kosei - Team Members
 
 # User Stories
 
-## (Jinoo)
+## Jinoo
 As a 15-year-old boy, I want a fun and responsive snake game, with two-player capability with a snake character that responds to user progress. I want a multi-faceted game, with an objective of both attacking your opponent and obtaining the "reward", an apple which both players can obtain at any time.
+
+## Logan
+As a 15-year-old boy, I want a startup screen with a picture of the game in action with instructions on how to play the game, like WASD for player one and up arrow, down arrow, left arrow, and right arrow for player two. I also want a button to press, like "enter" to start the game.
+
+
 
