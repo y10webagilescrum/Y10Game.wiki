@@ -10,6 +10,9 @@ Logan, Kosei - Team Members
 
 # User Stories
 
+## Cole
+As a 16 year old boy, I want a game with an interesting background and soundtrack that catch my eye, whether it be an actual setting like a forest, the wild west or a futuristic city, or an animated background, it needs to be intriguing and eye catching. Along with this I want a soundtrack that fits along with both the idea of the game, and the setting in which it takes place.
+
 ## Jinoo
 As a 15-year-old boy, I want a fun and responsive snake game, with two-player capability with a snake character that responds to user progress. I want a multi-faceted game, with an objective of both attacking your opponent and obtaining the "reward", an apple which both players can obtain at any time.
 
