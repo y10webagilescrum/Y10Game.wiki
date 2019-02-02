@@ -1,1 +1,0 @@
-As a 15 year old boy, I want a startup screen with a picture of the game in action with instructions on how to play to game, like wasd for player one and uparrow, downarrow, leftarrow, and rightarrow for player two . I also want a button to press like "enter" to start the game.    
