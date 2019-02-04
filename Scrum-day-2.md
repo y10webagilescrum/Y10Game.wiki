@@ -10,4 +10,4 @@ ii) Still trying to implement Background Music
 iii) End Screen
 
 ### Planning
-The group have made improvements from the last scrum. Cole has made the startup/home page and Ginoo is still trying to make the game two player. Kosei is still trying to implement background music. Logan will work on the end screen while Cole helps with the implement of music.
+The group have made improvements from the last scrum. Cole has made the startup/home page and Ginoo is still trying to make the game two player. Kosei is still trying to implement background music. Logan is also trying to implement the pixelapple.png into the game. 
