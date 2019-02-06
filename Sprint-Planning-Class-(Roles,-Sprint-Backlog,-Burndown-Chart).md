@@ -10,6 +10,8 @@ Logan, Kosei - Team Members
 
 [Day 2 Burndown Chart](https://postimg.cc/62dKQdRP)
 
+[Day 3 Burndown Chart](https://postimg.cc/3k3vpyM0)
+
 # Sprint Backlog
 
 ## Cole
