@@ -1,5 +1,5 @@
 # Standup
-Let's get a picture of our standup meeting
+
 # Objectives
 Objectives for this Scrum are as follows:
 
