@@ -21,5 +21,6 @@ Background
 Expand gameplay
 
 Would have been nice to get apple image
+
 # Jettison
 Two-player mode
