@@ -1,2 +1,0 @@
-
-As a 15-year-old boy, I did not just a game in the corner of the screen. I wanted to create a quality background so the game had more professionalism. I also wanted nice background music that fit the game and helped me continue playing the game. Also, changing the color of the snake so that players have more different ways to play the game would make it more professional.
