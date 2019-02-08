@@ -1,5 +1,6 @@
 # Standup
-![](https://user-images.githubusercontent.com/43788078/52456793-86174600-2b24-11e9-86c0-3181447ff172.JPG)## Objectives
+https://user-images.githubusercontent.com/43788078/52456793-86174600-2b24-11e9-86c0-3181447ff172.JPG
+## Objectives
 Objectives for this Scrum are as follows:
 
 i) Still trying to get two-player up and running
