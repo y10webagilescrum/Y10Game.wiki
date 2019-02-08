@@ -1,5 +1,6 @@
 # Standup
 Picture of our standup meeting:
+
 https://user-images.githubusercontent.com/43788078/52456745-43556e00-2b24-11e9-9144-4f1c172045d8.JPG
 ## Objectives
 Objectives for this Scrum are as follows:
