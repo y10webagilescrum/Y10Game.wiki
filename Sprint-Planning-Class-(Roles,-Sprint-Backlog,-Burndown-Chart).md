@@ -23,5 +23,7 @@ As a 15-year-old boy, I want a fun and responsive snake game, with two-player ca
 ## Logan
 As a 15-year-old boy, I want a startup screen with a picture of the game in action with instructions on how to play the game, like WASD for player one and up arrow, down arrow, left arrow, and right arrow for player two. I also want a button to press, like "enter" to start the game.
 
+## Kosei
+As a 15-year-old boy, I did not just a game in the corner of the screen. I wanted to create a quality background so the game had more professionalism. I also wanted nice background music that fit the game and helped me continue playing the game. Also, changing the color of the snake so that players have more different ways to play the game would make it more professional.
 
 
